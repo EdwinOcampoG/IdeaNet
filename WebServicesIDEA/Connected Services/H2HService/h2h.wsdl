@@ -1,0 +1,3085 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:tns="http://microsoft.com/webservices/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" targetNamespace="http://microsoft.com/webservices/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://microsoft.com/webservices/">
+      <s:element name="Actualizarsaldofondeo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="canal" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="valor" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fuente" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ActualizarsaldofondeoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ActualizarsaldofondeoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Enviar_Correo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="para" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="asunto" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="cuerpo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Enviar_CorreoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Enviar_CorreoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Enviar_CorreoAnexo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="para" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="asunto" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="cuerpo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="anexo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Enviar_CorreoAnexoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Enviar_CorreoAnexoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CrearLotes">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CrearLotesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CrearLotesResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ListasLoteBD">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ListasLoteBDResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ListasLoteBDResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidarSaldos">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidarSaldosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ValidarSaldosResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EscribirArchivoLoteBO">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="canal" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EscribirArchivoLoteBOResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="EscribirArchivoLoteBOResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EnviarArchivoBanco">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="origen" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="destino" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="canal" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sectran" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EnviarArchivoBancoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="EnviarArchivoBancoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InformeDiarioLotes">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="fechadesde" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fechahasta" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InformeDiarioLotesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="InformeDiarioLotesResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InformeListas">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="fechadesde" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fechahasta" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InformeListasResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="InformeListasResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DesencriptarBancoOccidente">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rutaarchivoentrada" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rutasalida" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DesencriptarBancoOccidenteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DesencriptarBancoOccidenteResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DesencriptarBancolombia">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rutaarchivoentrada" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rutasalida" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DesencriptarBancolombiaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DesencriptarBancolombiaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ActualizarSaldosMulticash">
+        <s:complexType />
+      </s:element>
+      <s:element name="ActualizarSaldosMulticashResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ActualizarSaldosMulticashResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Cargar_Observaciones">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="secuencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="observacion" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="estado" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Cargar_ObservacionesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Cargar_ObservacionesResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ProcesadoOperaciones">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="secuencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="estado" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="observacion" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ProcesadoOperacionesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ProcesadoOperacionesResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertDetalleLoteEstado">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="secuencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="estado" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="observacion" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="InsertDetalleLoteEstadoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="InsertDetalleLoteEstadoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Correoslote">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CorreosloteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CorreosloteResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ListaLotesFondeo">
+        <s:complexType />
+      </s:element>
+      <s:element name="ListaLotesFondeoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ListaLotesFondeoResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CanalesDePago">
+        <s:complexType />
+      </s:element>
+      <s:element name="CanalesDePagoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CanalesDePagoResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CambiarEstadoLoteDetalle">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="secuencia" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CambiarEstadoLoteDetalleResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CambiarEstadoLoteDetalleResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RespuestaAcuseEnvio">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="canal" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Id" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RespuestaAcuseEnvioResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="RespuestaAcuseEnvioResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RespuestaSabana">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="canal" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Id" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RespuestaSabanaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="RespuestaSabanaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RespuestaAcuseEnvioBancolomia">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="canal" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Id" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RespuestaAcuseEnvioBancolomiaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="RespuestaAcuseEnvioBancolomiaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RespuestaSabanaBancolombiaRTAI">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="canal" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Id" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RespuestaSabanaBancolombiaRTAIResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="RespuestaSabanaBancolombiaRTAIResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RespuestaSabanaBancolombiaRTAL">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="canal" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="Id" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RespuestaSabanaBancolombiaRTALResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="RespuestaSabanaBancolombiaRTALResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerBancosLotes">
+        <s:complexType />
+      </s:element>
+      <s:element name="ObtenerBancosLotesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerBancosLotesResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerEstadosLotes">
+        <s:complexType />
+      </s:element>
+      <s:element name="ObtenerEstadosLotesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerEstadosLotesResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerLotesAll">
+        <s:complexType />
+      </s:element>
+      <s:element name="ObtenerLotesAllResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerLotesAllResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerLotesDetalles">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerLotesDetallesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerLotesDetallesResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PruebaCifrado">
+        <s:complexType />
+      </s:element>
+      <s:element name="PruebaCifradoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PruebaCifradoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="TransaccionesPendientes">
+        <s:complexType />
+      </s:element>
+      <s:element name="TransaccionesPendientesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="TransaccionesPendientesResult">
+              <s:complexType>
+                <s:sequence>
+                  <s:element ref="s:schema" />
+                  <s:any />
+                </s:sequence>
+              </s:complexType>
+            </s:element>
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ActualizarEstadoDetalle">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="lote" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="estado" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="secuencia" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="usuario" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ActualizarEstadoDetalleResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ActualizarEstadoDetalleResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PruebaWebService">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Lote" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PruebaWebServiceResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PruebaWebServiceResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EnviarReporteLoteFinal">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="idLote" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="canal" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="correoDestino" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="EnviarReporteLoteFinalResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="EnviarReporteLoteFinalResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DescargarComprobante">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="idLote" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="canal" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DescargarComprobanteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DescargarComprobanteResult" type="s:base64Binary" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DescargarComprobanteBase64">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="idLote" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="canal" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DescargarComprobanteBase64Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DescargarComprobanteBase64Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="string" nillable="true" type="s:string" />
+      <s:element name="DataSet" nillable="true">
+        <s:complexType>
+          <s:sequence>
+            <s:element ref="s:schema" />
+            <s:any />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="base64Binary" nillable="true" type="s:base64Binary" />
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="ActualizarsaldofondeoSoapIn">
+    <wsdl:part name="parameters" element="tns:Actualizarsaldofondeo" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarsaldofondeoSoapOut">
+    <wsdl:part name="parameters" element="tns:ActualizarsaldofondeoResponse" />
+  </wsdl:message>
+  <wsdl:message name="Enviar_CorreoSoapIn">
+    <wsdl:part name="parameters" element="tns:Enviar_Correo" />
+  </wsdl:message>
+  <wsdl:message name="Enviar_CorreoSoapOut">
+    <wsdl:part name="parameters" element="tns:Enviar_CorreoResponse" />
+  </wsdl:message>
+  <wsdl:message name="Enviar_CorreoAnexoSoapIn">
+    <wsdl:part name="parameters" element="tns:Enviar_CorreoAnexo" />
+  </wsdl:message>
+  <wsdl:message name="Enviar_CorreoAnexoSoapOut">
+    <wsdl:part name="parameters" element="tns:Enviar_CorreoAnexoResponse" />
+  </wsdl:message>
+  <wsdl:message name="CrearLotesSoapIn">
+    <wsdl:part name="parameters" element="tns:CrearLotes" />
+  </wsdl:message>
+  <wsdl:message name="CrearLotesSoapOut">
+    <wsdl:part name="parameters" element="tns:CrearLotesResponse" />
+  </wsdl:message>
+  <wsdl:message name="ListasLoteBDSoapIn">
+    <wsdl:part name="parameters" element="tns:ListasLoteBD" />
+  </wsdl:message>
+  <wsdl:message name="ListasLoteBDSoapOut">
+    <wsdl:part name="parameters" element="tns:ListasLoteBDResponse" />
+  </wsdl:message>
+  <wsdl:message name="ValidarSaldosSoapIn">
+    <wsdl:part name="parameters" element="tns:ValidarSaldos" />
+  </wsdl:message>
+  <wsdl:message name="ValidarSaldosSoapOut">
+    <wsdl:part name="parameters" element="tns:ValidarSaldosResponse" />
+  </wsdl:message>
+  <wsdl:message name="EscribirArchivoLoteBOSoapIn">
+    <wsdl:part name="parameters" element="tns:EscribirArchivoLoteBO" />
+  </wsdl:message>
+  <wsdl:message name="EscribirArchivoLoteBOSoapOut">
+    <wsdl:part name="parameters" element="tns:EscribirArchivoLoteBOResponse" />
+  </wsdl:message>
+  <wsdl:message name="EnviarArchivoBancoSoapIn">
+    <wsdl:part name="parameters" element="tns:EnviarArchivoBanco" />
+  </wsdl:message>
+  <wsdl:message name="EnviarArchivoBancoSoapOut">
+    <wsdl:part name="parameters" element="tns:EnviarArchivoBancoResponse" />
+  </wsdl:message>
+  <wsdl:message name="InformeDiarioLotesSoapIn">
+    <wsdl:part name="parameters" element="tns:InformeDiarioLotes" />
+  </wsdl:message>
+  <wsdl:message name="InformeDiarioLotesSoapOut">
+    <wsdl:part name="parameters" element="tns:InformeDiarioLotesResponse" />
+  </wsdl:message>
+  <wsdl:message name="InformeListasSoapIn">
+    <wsdl:part name="parameters" element="tns:InformeListas" />
+  </wsdl:message>
+  <wsdl:message name="InformeListasSoapOut">
+    <wsdl:part name="parameters" element="tns:InformeListasResponse" />
+  </wsdl:message>
+  <wsdl:message name="DesencriptarBancoOccidenteSoapIn">
+    <wsdl:part name="parameters" element="tns:DesencriptarBancoOccidente" />
+  </wsdl:message>
+  <wsdl:message name="DesencriptarBancoOccidenteSoapOut">
+    <wsdl:part name="parameters" element="tns:DesencriptarBancoOccidenteResponse" />
+  </wsdl:message>
+  <wsdl:message name="DesencriptarBancolombiaSoapIn">
+    <wsdl:part name="parameters" element="tns:DesencriptarBancolombia" />
+  </wsdl:message>
+  <wsdl:message name="DesencriptarBancolombiaSoapOut">
+    <wsdl:part name="parameters" element="tns:DesencriptarBancolombiaResponse" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarSaldosMulticashSoapIn">
+    <wsdl:part name="parameters" element="tns:ActualizarSaldosMulticash" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarSaldosMulticashSoapOut">
+    <wsdl:part name="parameters" element="tns:ActualizarSaldosMulticashResponse" />
+  </wsdl:message>
+  <wsdl:message name="Cargar_ObservacionesSoapIn">
+    <wsdl:part name="parameters" element="tns:Cargar_Observaciones" />
+  </wsdl:message>
+  <wsdl:message name="Cargar_ObservacionesSoapOut">
+    <wsdl:part name="parameters" element="tns:Cargar_ObservacionesResponse" />
+  </wsdl:message>
+  <wsdl:message name="ProcesadoOperacionesSoapIn">
+    <wsdl:part name="parameters" element="tns:ProcesadoOperaciones" />
+  </wsdl:message>
+  <wsdl:message name="ProcesadoOperacionesSoapOut">
+    <wsdl:part name="parameters" element="tns:ProcesadoOperacionesResponse" />
+  </wsdl:message>
+  <wsdl:message name="InsertDetalleLoteEstadoSoapIn">
+    <wsdl:part name="parameters" element="tns:InsertDetalleLoteEstado" />
+  </wsdl:message>
+  <wsdl:message name="InsertDetalleLoteEstadoSoapOut">
+    <wsdl:part name="parameters" element="tns:InsertDetalleLoteEstadoResponse" />
+  </wsdl:message>
+  <wsdl:message name="CorreosloteSoapIn">
+    <wsdl:part name="parameters" element="tns:Correoslote" />
+  </wsdl:message>
+  <wsdl:message name="CorreosloteSoapOut">
+    <wsdl:part name="parameters" element="tns:CorreosloteResponse" />
+  </wsdl:message>
+  <wsdl:message name="ListaLotesFondeoSoapIn">
+    <wsdl:part name="parameters" element="tns:ListaLotesFondeo" />
+  </wsdl:message>
+  <wsdl:message name="ListaLotesFondeoSoapOut">
+    <wsdl:part name="parameters" element="tns:ListaLotesFondeoResponse" />
+  </wsdl:message>
+  <wsdl:message name="CanalesDePagoSoapIn">
+    <wsdl:part name="parameters" element="tns:CanalesDePago" />
+  </wsdl:message>
+  <wsdl:message name="CanalesDePagoSoapOut">
+    <wsdl:part name="parameters" element="tns:CanalesDePagoResponse" />
+  </wsdl:message>
+  <wsdl:message name="CambiarEstadoLoteDetalleSoapIn">
+    <wsdl:part name="parameters" element="tns:CambiarEstadoLoteDetalle" />
+  </wsdl:message>
+  <wsdl:message name="CambiarEstadoLoteDetalleSoapOut">
+    <wsdl:part name="parameters" element="tns:CambiarEstadoLoteDetalleResponse" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaAcuseEnvioSoapIn">
+    <wsdl:part name="parameters" element="tns:RespuestaAcuseEnvio" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaAcuseEnvioSoapOut">
+    <wsdl:part name="parameters" element="tns:RespuestaAcuseEnvioResponse" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaSoapIn">
+    <wsdl:part name="parameters" element="tns:RespuestaSabana" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaSoapOut">
+    <wsdl:part name="parameters" element="tns:RespuestaSabanaResponse" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaAcuseEnvioBancolomiaSoapIn">
+    <wsdl:part name="parameters" element="tns:RespuestaAcuseEnvioBancolomia" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaAcuseEnvioBancolomiaSoapOut">
+    <wsdl:part name="parameters" element="tns:RespuestaAcuseEnvioBancolomiaResponse" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaBancolombiaRTAISoapIn">
+    <wsdl:part name="parameters" element="tns:RespuestaSabanaBancolombiaRTAI" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaBancolombiaRTAISoapOut">
+    <wsdl:part name="parameters" element="tns:RespuestaSabanaBancolombiaRTAIResponse" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaBancolombiaRTALSoapIn">
+    <wsdl:part name="parameters" element="tns:RespuestaSabanaBancolombiaRTAL" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaBancolombiaRTALSoapOut">
+    <wsdl:part name="parameters" element="tns:RespuestaSabanaBancolombiaRTALResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerBancosLotesSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerBancosLotes" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerBancosLotesSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerBancosLotesResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerEstadosLotesSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerEstadosLotes" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerEstadosLotesSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerEstadosLotesResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerLotesAllSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerLotesAll" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerLotesAllSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerLotesAllResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerLotesDetallesSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerLotesDetalles" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerLotesDetallesSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerLotesDetallesResponse" />
+  </wsdl:message>
+  <wsdl:message name="PruebaCifradoSoapIn">
+    <wsdl:part name="parameters" element="tns:PruebaCifrado" />
+  </wsdl:message>
+  <wsdl:message name="PruebaCifradoSoapOut">
+    <wsdl:part name="parameters" element="tns:PruebaCifradoResponse" />
+  </wsdl:message>
+  <wsdl:message name="TransaccionesPendientesSoapIn">
+    <wsdl:part name="parameters" element="tns:TransaccionesPendientes" />
+  </wsdl:message>
+  <wsdl:message name="TransaccionesPendientesSoapOut">
+    <wsdl:part name="parameters" element="tns:TransaccionesPendientesResponse" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarEstadoDetalleSoapIn">
+    <wsdl:part name="parameters" element="tns:ActualizarEstadoDetalle" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarEstadoDetalleSoapOut">
+    <wsdl:part name="parameters" element="tns:ActualizarEstadoDetalleResponse" />
+  </wsdl:message>
+  <wsdl:message name="PruebaWebServiceSoapIn">
+    <wsdl:part name="parameters" element="tns:PruebaWebService" />
+  </wsdl:message>
+  <wsdl:message name="PruebaWebServiceSoapOut">
+    <wsdl:part name="parameters" element="tns:PruebaWebServiceResponse" />
+  </wsdl:message>
+  <wsdl:message name="EnviarReporteLoteFinalSoapIn">
+    <wsdl:part name="parameters" element="tns:EnviarReporteLoteFinal" />
+  </wsdl:message>
+  <wsdl:message name="EnviarReporteLoteFinalSoapOut">
+    <wsdl:part name="parameters" element="tns:EnviarReporteLoteFinalResponse" />
+  </wsdl:message>
+  <wsdl:message name="DescargarComprobanteSoapIn">
+    <wsdl:part name="parameters" element="tns:DescargarComprobante" />
+  </wsdl:message>
+  <wsdl:message name="DescargarComprobanteSoapOut">
+    <wsdl:part name="parameters" element="tns:DescargarComprobanteResponse" />
+  </wsdl:message>
+  <wsdl:message name="DescargarComprobanteBase64SoapIn">
+    <wsdl:part name="parameters" element="tns:DescargarComprobanteBase64" />
+  </wsdl:message>
+  <wsdl:message name="DescargarComprobanteBase64SoapOut">
+    <wsdl:part name="parameters" element="tns:DescargarComprobanteBase64Response" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarsaldofondeoHttpGetIn">
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="valor" type="s:string" />
+    <wsdl:part name="usuario" type="s:string" />
+    <wsdl:part name="fuente" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarsaldofondeoHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="Enviar_CorreoHttpGetIn">
+    <wsdl:part name="para" type="s:string" />
+    <wsdl:part name="asunto" type="s:string" />
+    <wsdl:part name="cuerpo" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="Enviar_CorreoHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="Enviar_CorreoAnexoHttpGetIn">
+    <wsdl:part name="para" type="s:string" />
+    <wsdl:part name="asunto" type="s:string" />
+    <wsdl:part name="cuerpo" type="s:string" />
+    <wsdl:part name="anexo" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="Enviar_CorreoAnexoHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="CrearLotesHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="CrearLotesHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ListasLoteBDHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ListasLoteBDHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ValidarSaldosHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ValidarSaldosHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="EscribirArchivoLoteBOHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="EscribirArchivoLoteBOHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="EnviarArchivoBancoHttpGetIn">
+    <wsdl:part name="origen" type="s:string" />
+    <wsdl:part name="destino" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="sectran" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="EnviarArchivoBancoHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="InformeDiarioLotesHttpGetIn">
+    <wsdl:part name="fechadesde" type="s:string" />
+    <wsdl:part name="fechahasta" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="InformeDiarioLotesHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="InformeListasHttpGetIn">
+    <wsdl:part name="fechadesde" type="s:string" />
+    <wsdl:part name="fechahasta" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="InformeListasHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="DesencriptarBancoOccidenteHttpGetIn">
+    <wsdl:part name="rutaarchivoentrada" type="s:string" />
+    <wsdl:part name="rutasalida" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="DesencriptarBancoOccidenteHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="DesencriptarBancolombiaHttpGetIn">
+    <wsdl:part name="rutaarchivoentrada" type="s:string" />
+    <wsdl:part name="rutasalida" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="DesencriptarBancolombiaHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarSaldosMulticashHttpGetIn" />
+  <wsdl:message name="ActualizarSaldosMulticashHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="Cargar_ObservacionesHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="secuencia" type="s:string" />
+    <wsdl:part name="observacion" type="s:string" />
+    <wsdl:part name="fecha" type="s:string" />
+    <wsdl:part name="usuario" type="s:string" />
+    <wsdl:part name="estado" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="Cargar_ObservacionesHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ProcesadoOperacionesHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="secuencia" type="s:string" />
+    <wsdl:part name="estado" type="s:string" />
+    <wsdl:part name="fecha" type="s:string" />
+    <wsdl:part name="observacion" type="s:string" />
+    <wsdl:part name="usuario" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ProcesadoOperacionesHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="InsertDetalleLoteEstadoHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="secuencia" type="s:string" />
+    <wsdl:part name="estado" type="s:string" />
+    <wsdl:part name="fecha" type="s:string" />
+    <wsdl:part name="observacion" type="s:string" />
+    <wsdl:part name="usuario" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="InsertDetalleLoteEstadoHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="CorreosloteHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="CorreosloteHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="ListaLotesFondeoHttpGetIn" />
+  <wsdl:message name="ListaLotesFondeoHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="CanalesDePagoHttpGetIn" />
+  <wsdl:message name="CanalesDePagoHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="CambiarEstadoLoteDetalleHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="secuencia" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="CambiarEstadoLoteDetalleHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaAcuseEnvioHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="Id" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaAcuseEnvioHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="Id" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaAcuseEnvioBancolomiaHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="Id" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaAcuseEnvioBancolomiaHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaBancolombiaRTAIHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="Id" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaBancolombiaRTAIHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaBancolombiaRTALHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="Id" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaBancolombiaRTALHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerBancosLotesHttpGetIn" />
+  <wsdl:message name="ObtenerBancosLotesHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerEstadosLotesHttpGetIn" />
+  <wsdl:message name="ObtenerEstadosLotesHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerLotesAllHttpGetIn" />
+  <wsdl:message name="ObtenerLotesAllHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerLotesDetallesHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerLotesDetallesHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="PruebaCifradoHttpGetIn" />
+  <wsdl:message name="PruebaCifradoHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="TransaccionesPendientesHttpGetIn" />
+  <wsdl:message name="TransaccionesPendientesHttpGetOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarEstadoDetalleHttpGetIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="estado" type="s:string" />
+    <wsdl:part name="secuencia" type="s:string" />
+    <wsdl:part name="usuario" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarEstadoDetalleHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="PruebaWebServiceHttpGetIn">
+    <wsdl:part name="Lote" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="PruebaWebServiceHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="EnviarReporteLoteFinalHttpGetIn">
+    <wsdl:part name="idLote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="correoDestino" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="EnviarReporteLoteFinalHttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="DescargarComprobanteHttpGetIn">
+    <wsdl:part name="idLote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="DescargarComprobanteHttpGetOut">
+    <wsdl:part name="Body" element="tns:base64Binary" />
+  </wsdl:message>
+  <wsdl:message name="DescargarComprobanteBase64HttpGetIn">
+    <wsdl:part name="idLote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="DescargarComprobanteBase64HttpGetOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarsaldofondeoHttpPostIn">
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="valor" type="s:string" />
+    <wsdl:part name="usuario" type="s:string" />
+    <wsdl:part name="fuente" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarsaldofondeoHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="Enviar_CorreoHttpPostIn">
+    <wsdl:part name="para" type="s:string" />
+    <wsdl:part name="asunto" type="s:string" />
+    <wsdl:part name="cuerpo" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="Enviar_CorreoHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="Enviar_CorreoAnexoHttpPostIn">
+    <wsdl:part name="para" type="s:string" />
+    <wsdl:part name="asunto" type="s:string" />
+    <wsdl:part name="cuerpo" type="s:string" />
+    <wsdl:part name="anexo" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="Enviar_CorreoAnexoHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="CrearLotesHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="CrearLotesHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ListasLoteBDHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ListasLoteBDHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ValidarSaldosHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ValidarSaldosHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="EscribirArchivoLoteBOHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="EscribirArchivoLoteBOHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="EnviarArchivoBancoHttpPostIn">
+    <wsdl:part name="origen" type="s:string" />
+    <wsdl:part name="destino" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="sectran" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="EnviarArchivoBancoHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="InformeDiarioLotesHttpPostIn">
+    <wsdl:part name="fechadesde" type="s:string" />
+    <wsdl:part name="fechahasta" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="InformeDiarioLotesHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="InformeListasHttpPostIn">
+    <wsdl:part name="fechadesde" type="s:string" />
+    <wsdl:part name="fechahasta" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="InformeListasHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="DesencriptarBancoOccidenteHttpPostIn">
+    <wsdl:part name="rutaarchivoentrada" type="s:string" />
+    <wsdl:part name="rutasalida" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="DesencriptarBancoOccidenteHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="DesencriptarBancolombiaHttpPostIn">
+    <wsdl:part name="rutaarchivoentrada" type="s:string" />
+    <wsdl:part name="rutasalida" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="DesencriptarBancolombiaHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarSaldosMulticashHttpPostIn" />
+  <wsdl:message name="ActualizarSaldosMulticashHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="Cargar_ObservacionesHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="secuencia" type="s:string" />
+    <wsdl:part name="observacion" type="s:string" />
+    <wsdl:part name="fecha" type="s:string" />
+    <wsdl:part name="usuario" type="s:string" />
+    <wsdl:part name="estado" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="Cargar_ObservacionesHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ProcesadoOperacionesHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="secuencia" type="s:string" />
+    <wsdl:part name="estado" type="s:string" />
+    <wsdl:part name="fecha" type="s:string" />
+    <wsdl:part name="observacion" type="s:string" />
+    <wsdl:part name="usuario" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ProcesadoOperacionesHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="InsertDetalleLoteEstadoHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="secuencia" type="s:string" />
+    <wsdl:part name="estado" type="s:string" />
+    <wsdl:part name="fecha" type="s:string" />
+    <wsdl:part name="observacion" type="s:string" />
+    <wsdl:part name="usuario" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="InsertDetalleLoteEstadoHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="CorreosloteHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="CorreosloteHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="ListaLotesFondeoHttpPostIn" />
+  <wsdl:message name="ListaLotesFondeoHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="CanalesDePagoHttpPostIn" />
+  <wsdl:message name="CanalesDePagoHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="CambiarEstadoLoteDetalleHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="secuencia" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="CambiarEstadoLoteDetalleHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaAcuseEnvioHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="Id" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaAcuseEnvioHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="Id" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaAcuseEnvioBancolomiaHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="Id" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaAcuseEnvioBancolomiaHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaBancolombiaRTAIHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="Id" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaBancolombiaRTAIHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaBancolombiaRTALHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="Id" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="RespuestaSabanaBancolombiaRTALHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerBancosLotesHttpPostIn" />
+  <wsdl:message name="ObtenerBancosLotesHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerEstadosLotesHttpPostIn" />
+  <wsdl:message name="ObtenerEstadosLotesHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerLotesAllHttpPostIn" />
+  <wsdl:message name="ObtenerLotesAllHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerLotesDetallesHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerLotesDetallesHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="PruebaCifradoHttpPostIn" />
+  <wsdl:message name="PruebaCifradoHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="TransaccionesPendientesHttpPostIn" />
+  <wsdl:message name="TransaccionesPendientesHttpPostOut">
+    <wsdl:part name="Body" element="tns:DataSet" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarEstadoDetalleHttpPostIn">
+    <wsdl:part name="lote" type="s:string" />
+    <wsdl:part name="estado" type="s:string" />
+    <wsdl:part name="secuencia" type="s:string" />
+    <wsdl:part name="usuario" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarEstadoDetalleHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="PruebaWebServiceHttpPostIn">
+    <wsdl:part name="Lote" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="PruebaWebServiceHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="EnviarReporteLoteFinalHttpPostIn">
+    <wsdl:part name="idLote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+    <wsdl:part name="correoDestino" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="EnviarReporteLoteFinalHttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:message name="DescargarComprobanteHttpPostIn">
+    <wsdl:part name="idLote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="DescargarComprobanteHttpPostOut">
+    <wsdl:part name="Body" element="tns:base64Binary" />
+  </wsdl:message>
+  <wsdl:message name="DescargarComprobanteBase64HttpPostIn">
+    <wsdl:part name="idLote" type="s:string" />
+    <wsdl:part name="canal" type="s:string" />
+  </wsdl:message>
+  <wsdl:message name="DescargarComprobanteBase64HttpPostOut">
+    <wsdl:part name="Body" element="tns:string" />
+  </wsdl:message>
+  <wsdl:portType name="H2HSoap">
+    <wsdl:operation name="Actualizarsaldofondeo">
+      <wsdl:input message="tns:ActualizarsaldofondeoSoapIn" />
+      <wsdl:output message="tns:ActualizarsaldofondeoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Enviar_Correo">
+      <wsdl:input message="tns:Enviar_CorreoSoapIn" />
+      <wsdl:output message="tns:Enviar_CorreoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Enviar_CorreoAnexo">
+      <wsdl:input message="tns:Enviar_CorreoAnexoSoapIn" />
+      <wsdl:output message="tns:Enviar_CorreoAnexoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CrearLotes">
+      <wsdl:input message="tns:CrearLotesSoapIn" />
+      <wsdl:output message="tns:CrearLotesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ListasLoteBD">
+      <wsdl:input message="tns:ListasLoteBDSoapIn" />
+      <wsdl:output message="tns:ListasLoteBDSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidarSaldos">
+      <wsdl:input message="tns:ValidarSaldosSoapIn" />
+      <wsdl:output message="tns:ValidarSaldosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EscribirArchivoLoteBO">
+      <wsdl:input message="tns:EscribirArchivoLoteBOSoapIn" />
+      <wsdl:output message="tns:EscribirArchivoLoteBOSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EnviarArchivoBanco">
+      <wsdl:input message="tns:EnviarArchivoBancoSoapIn" />
+      <wsdl:output message="tns:EnviarArchivoBancoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InformeDiarioLotes">
+      <wsdl:input message="tns:InformeDiarioLotesSoapIn" />
+      <wsdl:output message="tns:InformeDiarioLotesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InformeListas">
+      <wsdl:input message="tns:InformeListasSoapIn" />
+      <wsdl:output message="tns:InformeListasSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DesencriptarBancoOccidente">
+      <wsdl:input message="tns:DesencriptarBancoOccidenteSoapIn" />
+      <wsdl:output message="tns:DesencriptarBancoOccidenteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DesencriptarBancolombia">
+      <wsdl:input message="tns:DesencriptarBancolombiaSoapIn" />
+      <wsdl:output message="tns:DesencriptarBancolombiaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarSaldosMulticash">
+      <wsdl:input message="tns:ActualizarSaldosMulticashSoapIn" />
+      <wsdl:output message="tns:ActualizarSaldosMulticashSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Cargar_Observaciones">
+      <wsdl:input message="tns:Cargar_ObservacionesSoapIn" />
+      <wsdl:output message="tns:Cargar_ObservacionesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ProcesadoOperaciones">
+      <wsdl:input message="tns:ProcesadoOperacionesSoapIn" />
+      <wsdl:output message="tns:ProcesadoOperacionesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertDetalleLoteEstado">
+      <wsdl:input message="tns:InsertDetalleLoteEstadoSoapIn" />
+      <wsdl:output message="tns:InsertDetalleLoteEstadoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Correoslote">
+      <wsdl:input message="tns:CorreosloteSoapIn" />
+      <wsdl:output message="tns:CorreosloteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ListaLotesFondeo">
+      <wsdl:input message="tns:ListaLotesFondeoSoapIn" />
+      <wsdl:output message="tns:ListaLotesFondeoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CanalesDePago">
+      <wsdl:input message="tns:CanalesDePagoSoapIn" />
+      <wsdl:output message="tns:CanalesDePagoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CambiarEstadoLoteDetalle">
+      <wsdl:input message="tns:CambiarEstadoLoteDetalleSoapIn" />
+      <wsdl:output message="tns:CambiarEstadoLoteDetalleSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaAcuseEnvio">
+      <wsdl:input message="tns:RespuestaAcuseEnvioSoapIn" />
+      <wsdl:output message="tns:RespuestaAcuseEnvioSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabana">
+      <wsdl:input message="tns:RespuestaSabanaSoapIn" />
+      <wsdl:output message="tns:RespuestaSabanaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaAcuseEnvioBancolomia">
+      <wsdl:input message="tns:RespuestaAcuseEnvioBancolomiaSoapIn" />
+      <wsdl:output message="tns:RespuestaAcuseEnvioBancolomiaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabanaBancolombiaRTAI">
+      <wsdl:input message="tns:RespuestaSabanaBancolombiaRTAISoapIn" />
+      <wsdl:output message="tns:RespuestaSabanaBancolombiaRTAISoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabanaBancolombiaRTAL">
+      <wsdl:input message="tns:RespuestaSabanaBancolombiaRTALSoapIn" />
+      <wsdl:output message="tns:RespuestaSabanaBancolombiaRTALSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerBancosLotes">
+      <wsdl:input message="tns:ObtenerBancosLotesSoapIn" />
+      <wsdl:output message="tns:ObtenerBancosLotesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEstadosLotes">
+      <wsdl:input message="tns:ObtenerEstadosLotesSoapIn" />
+      <wsdl:output message="tns:ObtenerEstadosLotesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerLotesAll">
+      <wsdl:input message="tns:ObtenerLotesAllSoapIn" />
+      <wsdl:output message="tns:ObtenerLotesAllSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerLotesDetalles">
+      <wsdl:input message="tns:ObtenerLotesDetallesSoapIn" />
+      <wsdl:output message="tns:ObtenerLotesDetallesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PruebaCifrado">
+      <wsdl:input message="tns:PruebaCifradoSoapIn" />
+      <wsdl:output message="tns:PruebaCifradoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TransaccionesPendientes">
+      <wsdl:input message="tns:TransaccionesPendientesSoapIn" />
+      <wsdl:output message="tns:TransaccionesPendientesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarEstadoDetalle">
+      <wsdl:input message="tns:ActualizarEstadoDetalleSoapIn" />
+      <wsdl:output message="tns:ActualizarEstadoDetalleSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PruebaWebService">
+      <wsdl:input message="tns:PruebaWebServiceSoapIn" />
+      <wsdl:output message="tns:PruebaWebServiceSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EnviarReporteLoteFinal">
+      <wsdl:input message="tns:EnviarReporteLoteFinalSoapIn" />
+      <wsdl:output message="tns:EnviarReporteLoteFinalSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DescargarComprobante">
+      <wsdl:input message="tns:DescargarComprobanteSoapIn" />
+      <wsdl:output message="tns:DescargarComprobanteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DescargarComprobanteBase64">
+      <wsdl:input message="tns:DescargarComprobanteBase64SoapIn" />
+      <wsdl:output message="tns:DescargarComprobanteBase64SoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="H2HHttpGet">
+    <wsdl:operation name="Actualizarsaldofondeo">
+      <wsdl:input message="tns:ActualizarsaldofondeoHttpGetIn" />
+      <wsdl:output message="tns:ActualizarsaldofondeoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Enviar_Correo">
+      <wsdl:input message="tns:Enviar_CorreoHttpGetIn" />
+      <wsdl:output message="tns:Enviar_CorreoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Enviar_CorreoAnexo">
+      <wsdl:input message="tns:Enviar_CorreoAnexoHttpGetIn" />
+      <wsdl:output message="tns:Enviar_CorreoAnexoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CrearLotes">
+      <wsdl:input message="tns:CrearLotesHttpGetIn" />
+      <wsdl:output message="tns:CrearLotesHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ListasLoteBD">
+      <wsdl:input message="tns:ListasLoteBDHttpGetIn" />
+      <wsdl:output message="tns:ListasLoteBDHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidarSaldos">
+      <wsdl:input message="tns:ValidarSaldosHttpGetIn" />
+      <wsdl:output message="tns:ValidarSaldosHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EscribirArchivoLoteBO">
+      <wsdl:input message="tns:EscribirArchivoLoteBOHttpGetIn" />
+      <wsdl:output message="tns:EscribirArchivoLoteBOHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EnviarArchivoBanco">
+      <wsdl:input message="tns:EnviarArchivoBancoHttpGetIn" />
+      <wsdl:output message="tns:EnviarArchivoBancoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InformeDiarioLotes">
+      <wsdl:input message="tns:InformeDiarioLotesHttpGetIn" />
+      <wsdl:output message="tns:InformeDiarioLotesHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InformeListas">
+      <wsdl:input message="tns:InformeListasHttpGetIn" />
+      <wsdl:output message="tns:InformeListasHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DesencriptarBancoOccidente">
+      <wsdl:input message="tns:DesencriptarBancoOccidenteHttpGetIn" />
+      <wsdl:output message="tns:DesencriptarBancoOccidenteHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DesencriptarBancolombia">
+      <wsdl:input message="tns:DesencriptarBancolombiaHttpGetIn" />
+      <wsdl:output message="tns:DesencriptarBancolombiaHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarSaldosMulticash">
+      <wsdl:input message="tns:ActualizarSaldosMulticashHttpGetIn" />
+      <wsdl:output message="tns:ActualizarSaldosMulticashHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Cargar_Observaciones">
+      <wsdl:input message="tns:Cargar_ObservacionesHttpGetIn" />
+      <wsdl:output message="tns:Cargar_ObservacionesHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ProcesadoOperaciones">
+      <wsdl:input message="tns:ProcesadoOperacionesHttpGetIn" />
+      <wsdl:output message="tns:ProcesadoOperacionesHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertDetalleLoteEstado">
+      <wsdl:input message="tns:InsertDetalleLoteEstadoHttpGetIn" />
+      <wsdl:output message="tns:InsertDetalleLoteEstadoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Correoslote">
+      <wsdl:input message="tns:CorreosloteHttpGetIn" />
+      <wsdl:output message="tns:CorreosloteHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ListaLotesFondeo">
+      <wsdl:input message="tns:ListaLotesFondeoHttpGetIn" />
+      <wsdl:output message="tns:ListaLotesFondeoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CanalesDePago">
+      <wsdl:input message="tns:CanalesDePagoHttpGetIn" />
+      <wsdl:output message="tns:CanalesDePagoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CambiarEstadoLoteDetalle">
+      <wsdl:input message="tns:CambiarEstadoLoteDetalleHttpGetIn" />
+      <wsdl:output message="tns:CambiarEstadoLoteDetalleHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaAcuseEnvio">
+      <wsdl:input message="tns:RespuestaAcuseEnvioHttpGetIn" />
+      <wsdl:output message="tns:RespuestaAcuseEnvioHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabana">
+      <wsdl:input message="tns:RespuestaSabanaHttpGetIn" />
+      <wsdl:output message="tns:RespuestaSabanaHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaAcuseEnvioBancolomia">
+      <wsdl:input message="tns:RespuestaAcuseEnvioBancolomiaHttpGetIn" />
+      <wsdl:output message="tns:RespuestaAcuseEnvioBancolomiaHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabanaBancolombiaRTAI">
+      <wsdl:input message="tns:RespuestaSabanaBancolombiaRTAIHttpGetIn" />
+      <wsdl:output message="tns:RespuestaSabanaBancolombiaRTAIHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabanaBancolombiaRTAL">
+      <wsdl:input message="tns:RespuestaSabanaBancolombiaRTALHttpGetIn" />
+      <wsdl:output message="tns:RespuestaSabanaBancolombiaRTALHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerBancosLotes">
+      <wsdl:input message="tns:ObtenerBancosLotesHttpGetIn" />
+      <wsdl:output message="tns:ObtenerBancosLotesHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEstadosLotes">
+      <wsdl:input message="tns:ObtenerEstadosLotesHttpGetIn" />
+      <wsdl:output message="tns:ObtenerEstadosLotesHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerLotesAll">
+      <wsdl:input message="tns:ObtenerLotesAllHttpGetIn" />
+      <wsdl:output message="tns:ObtenerLotesAllHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerLotesDetalles">
+      <wsdl:input message="tns:ObtenerLotesDetallesHttpGetIn" />
+      <wsdl:output message="tns:ObtenerLotesDetallesHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PruebaCifrado">
+      <wsdl:input message="tns:PruebaCifradoHttpGetIn" />
+      <wsdl:output message="tns:PruebaCifradoHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TransaccionesPendientes">
+      <wsdl:input message="tns:TransaccionesPendientesHttpGetIn" />
+      <wsdl:output message="tns:TransaccionesPendientesHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarEstadoDetalle">
+      <wsdl:input message="tns:ActualizarEstadoDetalleHttpGetIn" />
+      <wsdl:output message="tns:ActualizarEstadoDetalleHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PruebaWebService">
+      <wsdl:input message="tns:PruebaWebServiceHttpGetIn" />
+      <wsdl:output message="tns:PruebaWebServiceHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EnviarReporteLoteFinal">
+      <wsdl:input message="tns:EnviarReporteLoteFinalHttpGetIn" />
+      <wsdl:output message="tns:EnviarReporteLoteFinalHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DescargarComprobante">
+      <wsdl:input message="tns:DescargarComprobanteHttpGetIn" />
+      <wsdl:output message="tns:DescargarComprobanteHttpGetOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DescargarComprobanteBase64">
+      <wsdl:input message="tns:DescargarComprobanteBase64HttpGetIn" />
+      <wsdl:output message="tns:DescargarComprobanteBase64HttpGetOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:portType name="H2HHttpPost">
+    <wsdl:operation name="Actualizarsaldofondeo">
+      <wsdl:input message="tns:ActualizarsaldofondeoHttpPostIn" />
+      <wsdl:output message="tns:ActualizarsaldofondeoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Enviar_Correo">
+      <wsdl:input message="tns:Enviar_CorreoHttpPostIn" />
+      <wsdl:output message="tns:Enviar_CorreoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Enviar_CorreoAnexo">
+      <wsdl:input message="tns:Enviar_CorreoAnexoHttpPostIn" />
+      <wsdl:output message="tns:Enviar_CorreoAnexoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CrearLotes">
+      <wsdl:input message="tns:CrearLotesHttpPostIn" />
+      <wsdl:output message="tns:CrearLotesHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ListasLoteBD">
+      <wsdl:input message="tns:ListasLoteBDHttpPostIn" />
+      <wsdl:output message="tns:ListasLoteBDHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidarSaldos">
+      <wsdl:input message="tns:ValidarSaldosHttpPostIn" />
+      <wsdl:output message="tns:ValidarSaldosHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EscribirArchivoLoteBO">
+      <wsdl:input message="tns:EscribirArchivoLoteBOHttpPostIn" />
+      <wsdl:output message="tns:EscribirArchivoLoteBOHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EnviarArchivoBanco">
+      <wsdl:input message="tns:EnviarArchivoBancoHttpPostIn" />
+      <wsdl:output message="tns:EnviarArchivoBancoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InformeDiarioLotes">
+      <wsdl:input message="tns:InformeDiarioLotesHttpPostIn" />
+      <wsdl:output message="tns:InformeDiarioLotesHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InformeListas">
+      <wsdl:input message="tns:InformeListasHttpPostIn" />
+      <wsdl:output message="tns:InformeListasHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DesencriptarBancoOccidente">
+      <wsdl:input message="tns:DesencriptarBancoOccidenteHttpPostIn" />
+      <wsdl:output message="tns:DesencriptarBancoOccidenteHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DesencriptarBancolombia">
+      <wsdl:input message="tns:DesencriptarBancolombiaHttpPostIn" />
+      <wsdl:output message="tns:DesencriptarBancolombiaHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarSaldosMulticash">
+      <wsdl:input message="tns:ActualizarSaldosMulticashHttpPostIn" />
+      <wsdl:output message="tns:ActualizarSaldosMulticashHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Cargar_Observaciones">
+      <wsdl:input message="tns:Cargar_ObservacionesHttpPostIn" />
+      <wsdl:output message="tns:Cargar_ObservacionesHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ProcesadoOperaciones">
+      <wsdl:input message="tns:ProcesadoOperacionesHttpPostIn" />
+      <wsdl:output message="tns:ProcesadoOperacionesHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="InsertDetalleLoteEstado">
+      <wsdl:input message="tns:InsertDetalleLoteEstadoHttpPostIn" />
+      <wsdl:output message="tns:InsertDetalleLoteEstadoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Correoslote">
+      <wsdl:input message="tns:CorreosloteHttpPostIn" />
+      <wsdl:output message="tns:CorreosloteHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ListaLotesFondeo">
+      <wsdl:input message="tns:ListaLotesFondeoHttpPostIn" />
+      <wsdl:output message="tns:ListaLotesFondeoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CanalesDePago">
+      <wsdl:input message="tns:CanalesDePagoHttpPostIn" />
+      <wsdl:output message="tns:CanalesDePagoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CambiarEstadoLoteDetalle">
+      <wsdl:input message="tns:CambiarEstadoLoteDetalleHttpPostIn" />
+      <wsdl:output message="tns:CambiarEstadoLoteDetalleHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaAcuseEnvio">
+      <wsdl:input message="tns:RespuestaAcuseEnvioHttpPostIn" />
+      <wsdl:output message="tns:RespuestaAcuseEnvioHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabana">
+      <wsdl:input message="tns:RespuestaSabanaHttpPostIn" />
+      <wsdl:output message="tns:RespuestaSabanaHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaAcuseEnvioBancolomia">
+      <wsdl:input message="tns:RespuestaAcuseEnvioBancolomiaHttpPostIn" />
+      <wsdl:output message="tns:RespuestaAcuseEnvioBancolomiaHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabanaBancolombiaRTAI">
+      <wsdl:input message="tns:RespuestaSabanaBancolombiaRTAIHttpPostIn" />
+      <wsdl:output message="tns:RespuestaSabanaBancolombiaRTAIHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabanaBancolombiaRTAL">
+      <wsdl:input message="tns:RespuestaSabanaBancolombiaRTALHttpPostIn" />
+      <wsdl:output message="tns:RespuestaSabanaBancolombiaRTALHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerBancosLotes">
+      <wsdl:input message="tns:ObtenerBancosLotesHttpPostIn" />
+      <wsdl:output message="tns:ObtenerBancosLotesHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEstadosLotes">
+      <wsdl:input message="tns:ObtenerEstadosLotesHttpPostIn" />
+      <wsdl:output message="tns:ObtenerEstadosLotesHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerLotesAll">
+      <wsdl:input message="tns:ObtenerLotesAllHttpPostIn" />
+      <wsdl:output message="tns:ObtenerLotesAllHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerLotesDetalles">
+      <wsdl:input message="tns:ObtenerLotesDetallesHttpPostIn" />
+      <wsdl:output message="tns:ObtenerLotesDetallesHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PruebaCifrado">
+      <wsdl:input message="tns:PruebaCifradoHttpPostIn" />
+      <wsdl:output message="tns:PruebaCifradoHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="TransaccionesPendientes">
+      <wsdl:input message="tns:TransaccionesPendientesHttpPostIn" />
+      <wsdl:output message="tns:TransaccionesPendientesHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarEstadoDetalle">
+      <wsdl:input message="tns:ActualizarEstadoDetalleHttpPostIn" />
+      <wsdl:output message="tns:ActualizarEstadoDetalleHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PruebaWebService">
+      <wsdl:input message="tns:PruebaWebServiceHttpPostIn" />
+      <wsdl:output message="tns:PruebaWebServiceHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="EnviarReporteLoteFinal">
+      <wsdl:input message="tns:EnviarReporteLoteFinalHttpPostIn" />
+      <wsdl:output message="tns:EnviarReporteLoteFinalHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DescargarComprobante">
+      <wsdl:input message="tns:DescargarComprobanteHttpPostIn" />
+      <wsdl:output message="tns:DescargarComprobanteHttpPostOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DescargarComprobanteBase64">
+      <wsdl:input message="tns:DescargarComprobanteBase64HttpPostIn" />
+      <wsdl:output message="tns:DescargarComprobanteBase64HttpPostOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="H2HSoap" type="tns:H2HSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="Actualizarsaldofondeo">
+      <soap:operation soapAction="http://microsoft.com/webservices/Actualizarsaldofondeo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Enviar_Correo">
+      <soap:operation soapAction="http://microsoft.com/webservices/Enviar_Correo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Enviar_CorreoAnexo">
+      <soap:operation soapAction="http://microsoft.com/webservices/Enviar_CorreoAnexo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CrearLotes">
+      <soap:operation soapAction="http://microsoft.com/webservices/CrearLotes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListasLoteBD">
+      <soap:operation soapAction="http://microsoft.com/webservices/ListasLoteBD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidarSaldos">
+      <soap:operation soapAction="http://microsoft.com/webservices/ValidarSaldos" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EscribirArchivoLoteBO">
+      <soap:operation soapAction="http://microsoft.com/webservices/EscribirArchivoLoteBO" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EnviarArchivoBanco">
+      <soap:operation soapAction="http://microsoft.com/webservices/EnviarArchivoBanco" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InformeDiarioLotes">
+      <soap:operation soapAction="http://microsoft.com/webservices/InformeDiarioLotes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InformeListas">
+      <soap:operation soapAction="http://microsoft.com/webservices/InformeListas" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DesencriptarBancoOccidente">
+      <soap:operation soapAction="http://microsoft.com/webservices/DesencriptarBancoOccidente" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DesencriptarBancolombia">
+      <soap:operation soapAction="http://microsoft.com/webservices/DesencriptarBancolombia" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarSaldosMulticash">
+      <soap:operation soapAction="http://microsoft.com/webservices/ActualizarSaldosMulticash" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Cargar_Observaciones">
+      <soap:operation soapAction="http://microsoft.com/webservices/Cargar_Observaciones" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ProcesadoOperaciones">
+      <soap:operation soapAction="http://microsoft.com/webservices/ProcesadoOperaciones" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertDetalleLoteEstado">
+      <soap:operation soapAction="http://microsoft.com/webservices/InsertDetalleLoteEstado" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Correoslote">
+      <soap:operation soapAction="http://microsoft.com/webservices/Correoslote" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListaLotesFondeo">
+      <soap:operation soapAction="http://microsoft.com/webservices/ListaLotesFondeo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CanalesDePago">
+      <soap:operation soapAction="http://microsoft.com/webservices/CanalesDePago" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CambiarEstadoLoteDetalle">
+      <soap:operation soapAction="http://microsoft.com/webservices/CambiarEstadoLoteDetalle" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaAcuseEnvio">
+      <soap:operation soapAction="http://microsoft.com/webservices/RespuestaAcuseEnvio" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabana">
+      <soap:operation soapAction="http://microsoft.com/webservices/RespuestaSabana" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaAcuseEnvioBancolomia">
+      <soap:operation soapAction="http://microsoft.com/webservices/RespuestaAcuseEnvioBancolomia" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabanaBancolombiaRTAI">
+      <soap:operation soapAction="http://microsoft.com/webservices/RespuestaSabanaBancolombiaRTAI" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabanaBancolombiaRTAL">
+      <soap:operation soapAction="http://microsoft.com/webservices/RespuestaSabanaBancolombiaRTAL" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerBancosLotes">
+      <soap:operation soapAction="http://microsoft.com/webservices/ObtenerBancosLotes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEstadosLotes">
+      <soap:operation soapAction="http://microsoft.com/webservices/ObtenerEstadosLotes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerLotesAll">
+      <soap:operation soapAction="http://microsoft.com/webservices/ObtenerLotesAll" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerLotesDetalles">
+      <soap:operation soapAction="http://microsoft.com/webservices/ObtenerLotesDetalles" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PruebaCifrado">
+      <soap:operation soapAction="http://microsoft.com/webservices/PruebaCifrado" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TransaccionesPendientes">
+      <soap:operation soapAction="http://microsoft.com/webservices/TransaccionesPendientes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarEstadoDetalle">
+      <soap:operation soapAction="http://microsoft.com/webservices/ActualizarEstadoDetalle" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PruebaWebService">
+      <soap:operation soapAction="http://microsoft.com/webservices/PruebaWebService" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EnviarReporteLoteFinal">
+      <soap:operation soapAction="http://microsoft.com/webservices/EnviarReporteLoteFinal" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DescargarComprobante">
+      <soap:operation soapAction="http://microsoft.com/webservices/DescargarComprobante" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DescargarComprobanteBase64">
+      <soap:operation soapAction="http://microsoft.com/webservices/DescargarComprobanteBase64" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="H2HSoap12" type="tns:H2HSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="Actualizarsaldofondeo">
+      <soap12:operation soapAction="http://microsoft.com/webservices/Actualizarsaldofondeo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Enviar_Correo">
+      <soap12:operation soapAction="http://microsoft.com/webservices/Enviar_Correo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Enviar_CorreoAnexo">
+      <soap12:operation soapAction="http://microsoft.com/webservices/Enviar_CorreoAnexo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CrearLotes">
+      <soap12:operation soapAction="http://microsoft.com/webservices/CrearLotes" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListasLoteBD">
+      <soap12:operation soapAction="http://microsoft.com/webservices/ListasLoteBD" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidarSaldos">
+      <soap12:operation soapAction="http://microsoft.com/webservices/ValidarSaldos" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EscribirArchivoLoteBO">
+      <soap12:operation soapAction="http://microsoft.com/webservices/EscribirArchivoLoteBO" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EnviarArchivoBanco">
+      <soap12:operation soapAction="http://microsoft.com/webservices/EnviarArchivoBanco" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InformeDiarioLotes">
+      <soap12:operation soapAction="http://microsoft.com/webservices/InformeDiarioLotes" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InformeListas">
+      <soap12:operation soapAction="http://microsoft.com/webservices/InformeListas" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DesencriptarBancoOccidente">
+      <soap12:operation soapAction="http://microsoft.com/webservices/DesencriptarBancoOccidente" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DesencriptarBancolombia">
+      <soap12:operation soapAction="http://microsoft.com/webservices/DesencriptarBancolombia" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarSaldosMulticash">
+      <soap12:operation soapAction="http://microsoft.com/webservices/ActualizarSaldosMulticash" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Cargar_Observaciones">
+      <soap12:operation soapAction="http://microsoft.com/webservices/Cargar_Observaciones" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ProcesadoOperaciones">
+      <soap12:operation soapAction="http://microsoft.com/webservices/ProcesadoOperaciones" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertDetalleLoteEstado">
+      <soap12:operation soapAction="http://microsoft.com/webservices/InsertDetalleLoteEstado" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Correoslote">
+      <soap12:operation soapAction="http://microsoft.com/webservices/Correoslote" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListaLotesFondeo">
+      <soap12:operation soapAction="http://microsoft.com/webservices/ListaLotesFondeo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CanalesDePago">
+      <soap12:operation soapAction="http://microsoft.com/webservices/CanalesDePago" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CambiarEstadoLoteDetalle">
+      <soap12:operation soapAction="http://microsoft.com/webservices/CambiarEstadoLoteDetalle" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaAcuseEnvio">
+      <soap12:operation soapAction="http://microsoft.com/webservices/RespuestaAcuseEnvio" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabana">
+      <soap12:operation soapAction="http://microsoft.com/webservices/RespuestaSabana" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaAcuseEnvioBancolomia">
+      <soap12:operation soapAction="http://microsoft.com/webservices/RespuestaAcuseEnvioBancolomia" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabanaBancolombiaRTAI">
+      <soap12:operation soapAction="http://microsoft.com/webservices/RespuestaSabanaBancolombiaRTAI" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabanaBancolombiaRTAL">
+      <soap12:operation soapAction="http://microsoft.com/webservices/RespuestaSabanaBancolombiaRTAL" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerBancosLotes">
+      <soap12:operation soapAction="http://microsoft.com/webservices/ObtenerBancosLotes" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEstadosLotes">
+      <soap12:operation soapAction="http://microsoft.com/webservices/ObtenerEstadosLotes" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerLotesAll">
+      <soap12:operation soapAction="http://microsoft.com/webservices/ObtenerLotesAll" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerLotesDetalles">
+      <soap12:operation soapAction="http://microsoft.com/webservices/ObtenerLotesDetalles" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PruebaCifrado">
+      <soap12:operation soapAction="http://microsoft.com/webservices/PruebaCifrado" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TransaccionesPendientes">
+      <soap12:operation soapAction="http://microsoft.com/webservices/TransaccionesPendientes" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarEstadoDetalle">
+      <soap12:operation soapAction="http://microsoft.com/webservices/ActualizarEstadoDetalle" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PruebaWebService">
+      <soap12:operation soapAction="http://microsoft.com/webservices/PruebaWebService" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EnviarReporteLoteFinal">
+      <soap12:operation soapAction="http://microsoft.com/webservices/EnviarReporteLoteFinal" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DescargarComprobante">
+      <soap12:operation soapAction="http://microsoft.com/webservices/DescargarComprobante" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DescargarComprobanteBase64">
+      <soap12:operation soapAction="http://microsoft.com/webservices/DescargarComprobanteBase64" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="H2HHttpGet" type="tns:H2HHttpGet">
+    <http:binding verb="GET" />
+    <wsdl:operation name="Actualizarsaldofondeo">
+      <http:operation location="/Actualizarsaldofondeo" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Enviar_Correo">
+      <http:operation location="/Enviar_Correo" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Enviar_CorreoAnexo">
+      <http:operation location="/Enviar_CorreoAnexo" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CrearLotes">
+      <http:operation location="/CrearLotes" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListasLoteBD">
+      <http:operation location="/ListasLoteBD" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidarSaldos">
+      <http:operation location="/ValidarSaldos" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EscribirArchivoLoteBO">
+      <http:operation location="/EscribirArchivoLoteBO" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EnviarArchivoBanco">
+      <http:operation location="/EnviarArchivoBanco" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InformeDiarioLotes">
+      <http:operation location="/InformeDiarioLotes" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InformeListas">
+      <http:operation location="/InformeListas" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DesencriptarBancoOccidente">
+      <http:operation location="/DesencriptarBancoOccidente" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DesencriptarBancolombia">
+      <http:operation location="/DesencriptarBancolombia" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarSaldosMulticash">
+      <http:operation location="/ActualizarSaldosMulticash" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Cargar_Observaciones">
+      <http:operation location="/Cargar_Observaciones" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ProcesadoOperaciones">
+      <http:operation location="/ProcesadoOperaciones" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertDetalleLoteEstado">
+      <http:operation location="/InsertDetalleLoteEstado" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Correoslote">
+      <http:operation location="/Correoslote" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListaLotesFondeo">
+      <http:operation location="/ListaLotesFondeo" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CanalesDePago">
+      <http:operation location="/CanalesDePago" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CambiarEstadoLoteDetalle">
+      <http:operation location="/CambiarEstadoLoteDetalle" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaAcuseEnvio">
+      <http:operation location="/RespuestaAcuseEnvio" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabana">
+      <http:operation location="/RespuestaSabana" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaAcuseEnvioBancolomia">
+      <http:operation location="/RespuestaAcuseEnvioBancolomia" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabanaBancolombiaRTAI">
+      <http:operation location="/RespuestaSabanaBancolombiaRTAI" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabanaBancolombiaRTAL">
+      <http:operation location="/RespuestaSabanaBancolombiaRTAL" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerBancosLotes">
+      <http:operation location="/ObtenerBancosLotes" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEstadosLotes">
+      <http:operation location="/ObtenerEstadosLotes" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerLotesAll">
+      <http:operation location="/ObtenerLotesAll" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerLotesDetalles">
+      <http:operation location="/ObtenerLotesDetalles" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PruebaCifrado">
+      <http:operation location="/PruebaCifrado" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TransaccionesPendientes">
+      <http:operation location="/TransaccionesPendientes" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarEstadoDetalle">
+      <http:operation location="/ActualizarEstadoDetalle" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PruebaWebService">
+      <http:operation location="/PruebaWebService" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EnviarReporteLoteFinal">
+      <http:operation location="/EnviarReporteLoteFinal" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DescargarComprobante">
+      <http:operation location="/DescargarComprobante" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DescargarComprobanteBase64">
+      <http:operation location="/DescargarComprobanteBase64" />
+      <wsdl:input>
+        <http:urlEncoded />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="H2HHttpPost" type="tns:H2HHttpPost">
+    <http:binding verb="POST" />
+    <wsdl:operation name="Actualizarsaldofondeo">
+      <http:operation location="/Actualizarsaldofondeo" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Enviar_Correo">
+      <http:operation location="/Enviar_Correo" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Enviar_CorreoAnexo">
+      <http:operation location="/Enviar_CorreoAnexo" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CrearLotes">
+      <http:operation location="/CrearLotes" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListasLoteBD">
+      <http:operation location="/ListasLoteBD" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidarSaldos">
+      <http:operation location="/ValidarSaldos" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EscribirArchivoLoteBO">
+      <http:operation location="/EscribirArchivoLoteBO" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EnviarArchivoBanco">
+      <http:operation location="/EnviarArchivoBanco" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InformeDiarioLotes">
+      <http:operation location="/InformeDiarioLotes" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InformeListas">
+      <http:operation location="/InformeListas" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DesencriptarBancoOccidente">
+      <http:operation location="/DesencriptarBancoOccidente" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DesencriptarBancolombia">
+      <http:operation location="/DesencriptarBancolombia" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarSaldosMulticash">
+      <http:operation location="/ActualizarSaldosMulticash" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Cargar_Observaciones">
+      <http:operation location="/Cargar_Observaciones" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ProcesadoOperaciones">
+      <http:operation location="/ProcesadoOperaciones" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="InsertDetalleLoteEstado">
+      <http:operation location="/InsertDetalleLoteEstado" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Correoslote">
+      <http:operation location="/Correoslote" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ListaLotesFondeo">
+      <http:operation location="/ListaLotesFondeo" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CanalesDePago">
+      <http:operation location="/CanalesDePago" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CambiarEstadoLoteDetalle">
+      <http:operation location="/CambiarEstadoLoteDetalle" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaAcuseEnvio">
+      <http:operation location="/RespuestaAcuseEnvio" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabana">
+      <http:operation location="/RespuestaSabana" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaAcuseEnvioBancolomia">
+      <http:operation location="/RespuestaAcuseEnvioBancolomia" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabanaBancolombiaRTAI">
+      <http:operation location="/RespuestaSabanaBancolombiaRTAI" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RespuestaSabanaBancolombiaRTAL">
+      <http:operation location="/RespuestaSabanaBancolombiaRTAL" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerBancosLotes">
+      <http:operation location="/ObtenerBancosLotes" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEstadosLotes">
+      <http:operation location="/ObtenerEstadosLotes" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerLotesAll">
+      <http:operation location="/ObtenerLotesAll" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerLotesDetalles">
+      <http:operation location="/ObtenerLotesDetalles" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PruebaCifrado">
+      <http:operation location="/PruebaCifrado" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="TransaccionesPendientes">
+      <http:operation location="/TransaccionesPendientes" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarEstadoDetalle">
+      <http:operation location="/ActualizarEstadoDetalle" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PruebaWebService">
+      <http:operation location="/PruebaWebService" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="EnviarReporteLoteFinal">
+      <http:operation location="/EnviarReporteLoteFinal" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DescargarComprobante">
+      <http:operation location="/DescargarComprobante" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DescargarComprobanteBase64">
+      <http:operation location="/DescargarComprobanteBase64" />
+      <wsdl:input>
+        <mime:content type="application/x-www-form-urlencoded" />
+      </wsdl:input>
+      <wsdl:output>
+        <mime:mimeXml part="Body" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="H2H">
+    <wsdl:port name="H2HSoap" binding="tns:H2HSoap">
+      <soap:address location="http://webservices/h2h.asmx" />
+    </wsdl:port>
+    <wsdl:port name="H2HSoap12" binding="tns:H2HSoap12">
+      <soap12:address location="http://webservices/h2h.asmx" />
+    </wsdl:port>
+    <wsdl:port name="H2HHttpGet" binding="tns:H2HHttpGet">
+      <http:address location="http://webservices/h2h.asmx" />
+    </wsdl:port>
+    <wsdl:port name="H2HHttpPost" binding="tns:H2HHttpPost">
+      <http:address location="http://webservices/h2h.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

@@ -1,0 +1,68 @@
+fetch first 10 rows only
+
+clientes por nit
+CLDPRD06.IDEINPROAS.siin01p maestro depositos n01nid
+CLDPRD06.IDEINPROAS.siic40p maestro terceros c40fum
+
+por n01nid = c40fum
+
+where c40nit = NIT
+ej 811032187-8
+
+gobernacion
+890900286
+
+***********************************************************************************************
+** esta es la que se programa
+************************************************************************************************
+select N01NPR,N01NPO,N01VSA,N01EST, replace(N01NOC,CHR(26),' '),C40NID,C40TID,replace(C40NOM,CHR(26),' '),N01FAP,N01USR,N01FUA
+from CLDPRD06.IDEINPROAS.siic40p, CLDPRD06.IDEINPROAS.siin01p
+where c40nid = '811032187'
+and c40fum = n01nid
+order by N01NPR
+*************************************************************************************************
+
+select *
+from CLDPRD06.IDEINPROAS.siic40p, CLDPRD06.IDEINPROAS.siin01p
+where c40nid = '811032187'
+and c40fum = n01nid
+and N01NPR = '00000000000000785'
+
+
+select replace(N01NOC,CHR(26),' '),N01NOC
+from CLDPRD06.IDEINPROAS.siic40p, CLDPRD06.IDEINPROAS.siin01p
+where c40nid = '811032187'
+and c40fum = n01nid
+and N01NPR = '00000000000000785'
+
+
+X07TID,X07NID,X07NBR,X07CPE,X07TUS,X07NEM,C40NOM,X07EMA
+
+
+********************************************************************************************
+MOVIMIENTOS CON TASAS
+select T04.C40NID nit, T04.C40NOM nombre_cliente, T03.N01NOC nombre_cuenta, T03.N01EST estado, T03.N01FAP fecha_apertura, cast(T01.N03NPR as double) numero_cuenta, 
+T03.N01NPO numero_producto, T01.N03FPR fech_movimiento, cast(trunc(T01.N03FPR / 100) as int)  fechaAM,
+T01.N03CTR codigo_movimiento, T02.J03DTR descripcion_movimiento, T01.N03VMO Valor,N13VNP tasa
+from CLDPRD06.IDEINPROAS.SIIN03 T01 LEFT OUTER JOIN CLDPRD06.IDEINPROAS.siin13 tasas ON T01.N03NPR = tasas.N13NPR and T01.N03FPR = tasas.N13FEF,
+CLDPRD06.IDEINPROAS.SIIJ03 T02, CLDPRD06.IDEINPROAS.SIIN01P T03, CLDPRD06.IDEINPROAS.SIIC40P T04 
+where T01.N03CTR = T02.J03NTR and T01.N03NPR = T03.N01NPR and T03.N01NID = C40FUM
+AND T01.N03FPR >= 20220101
+and cast(trunc(T01.N03FPR / 100) as int) = 202410
+and cast(T01.N03NPR as double) = 727
+order by T01.N03FPR
+
+select T04.C40NID nit, T04.C40NOM nombre_cliente, T03.N01NOC nombre_cuenta, T03.N01EST estado, T03.N01FAP fecha_apertura, cast(T01.N03NPR as double) numero_cuenta, 
+T03.N01NPO numero_producto, T01.N03FPR fech_movimiento, cast(trunc(T01.N03FPR / 100) as int)  fechaAM,
+T01.N03CTR codigo_movimiento, T02.J03DTR descripcion_movimiento, T01.N03VMO Valor,N13VNP tasa
+from CLDPRD06.IDEINPROAS.SIIN03 T01 , CLDPRD06.IDEINPROAS.siin13 tasas ,
+CLDPRD06.IDEINPROAS.SIIJ03 T02, CLDPRD06.IDEINPROAS.SIIN01P T03, CLDPRD06.IDEINPROAS.SIIC40P T04 
+where T01.N03CTR = T02.J03NTR and T01.N03NPR = T03.N01NPR and T03.N01NID = C40FUM
+AND T01.N03FPR >= 20220101
+and cast(trunc(T01.N03FPR / 100) as int) = 202410
+and cast(T01.N03NPR as double) = 727
+and T01.N03NPR = tasas.N13NPR 
+and tasas.N13FEF =  (select max(N13FEF) from CLDPRD06.IDEINPROAS.siin13 t1 where t1.N13FEF <= tasas.N13FEF and cast(t1.N13NPR  as integer) = 727)
+and cast(tasas.N13NPR  as integer) = 727
+order by T01.N03FPR
+fetch first 100 rows only

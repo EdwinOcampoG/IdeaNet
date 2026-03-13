@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "+6CWHRTM2Mg=",
+  "success": true,
+  "projectFilePath": "C:\\IDEANET\\WebServicesIDEA\\Laboratorio SAST\\Laboratorio SAST.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\edwinog\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\8.0.22\\microsoft.dotnet.ilcompiler.8.0.22.nupkg.sha512",
+    "C:\\Users\\edwinog\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.22\\microsoft.net.illink.tasks.8.0.22.nupkg.sha512",
+    "C:\\Users\\edwinog\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.22\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}

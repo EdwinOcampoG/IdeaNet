@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataSet xmlns="http://microsoft.com/webservices/">
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Table">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="id" type="xs:decimal" minOccurs="0" />
+                <xs:element name="fechasol" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="usugraba" type="xs:string" minOccurs="0" />
+                <xs:element name="nomconvenio" type="xs:string" minOccurs="0" />
+                <xs:element name="conveniosiif" type="xs:decimal" minOccurs="0" />
+                <xs:element name="nit" type="xs:decimal" minOccurs="0" />
+                <xs:element name="nomcli" type="xs:string" minOccurs="0" />
+                <xs:element name="valor" type="xs:decimal" minOccurs="0" />
+                <xs:element name="evento" type="xs:string" minOccurs="0" />
+                <xs:element name="Nitconsigna" type="xs:decimal" minOccurs="0" />
+                <xs:element name="nomconsigna" type="xs:string" minOccurs="0" />
+                <xs:element name="anexobanco" type="xs:string" minOccurs="0" />
+                <xs:element name="anexoconfirma" type="xs:string" minOccurs="0" />
+                <xs:element name="fecproc" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="usuproc" type="xs:string" minOccurs="0" />
+                <xs:element name="borrado" type="xs:decimal" minOccurs="0" />
+                <xs:element name="iden" type="xs:decimal" minOccurs="0" />
+                <xs:element name="idsol" type="xs:decimal" minOccurs="0" />
+                <xs:element name="idconvenio" type="xs:decimal" minOccurs="0" />
+                <xs:element name="nomencargo" type="xs:string" minOccurs="0" />
+                <xs:element name="cuenta" type="xs:decimal" minOccurs="0" />
+                <xs:element name="valoren" type="xs:decimal" minOccurs="0" />
+                <xs:element name="usugraba1" type="xs:string" minOccurs="0" />
+                <xs:element name="fechagraba" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <diffgr:diffgram xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:diffgr="urn:schemas-microsoft-com:xml-diffgram-v1">
+    <NewDataSet xmlns="">
+      <Table diffgr:id="Table1" msdata:rowOrder="0">
+        <id>1</id>
+        <fechasol>2024-07-16T06:52:21.35-05:00</fechasol>
+        <usugraba>MarthaGV</usugraba>
+        <nomconvenio>ADMINISTRACION DE RECURSOS PARA MODERNIZACION DELSISTEMA DE ALUMBRADO PUBLICO E INSTALACION DE PANELES SOLARES EN TERRITORIOS UBICADOS EN EL DEPARTAMENTO DE ANTIOQUIA</nomconvenio>
+        <conveniosiif>10000886</conveniosiif>
+        <nit>890900286</nit>
+        <nomcli>DEPARTAMENTO DE ANTIOQUIA</nomcli>
+        <valor>19000000000</valor>
+        <evento>1</evento>
+        <Nitconsigna>890900286</Nitconsigna>
+        <nomconsigna>DEPARTAMENTO DE ANTIOQUIA</nomconsigna>
+        <anexobanco>BANCOLOMBIA 0602 $19.000.000.000 convenio 10000886 12 de julio de 2024.pdf</anexobanco>
+        <anexoconfirma>SOPORTE CONSIGNACION BANCOLOMBIA 0602 $19.000.000.000 Julio 12 de 2024.msg</anexoconfirma>
+        <fecproc>2024-07-16T16:46:26.203-05:00</fecproc>
+        <usuproc>DoraVV</usuproc>
+        <borrado>0</borrado>
+        <iden>1</iden>
+        <idsol>1</idsol>
+        <idconvenio>10000886</idconvenio>
+        <nomencargo>ADMON DE RECURSOS PARA LA MODERNIZACION DE ALUMBRADO PUBLICO E INSTALACION PANELES SOLARES</nomencargo>
+        <cuenta>100015564</cuenta>
+        <valoren>19000000000</valoren>
+        <usugraba1>MarthaGV</usugraba1>
+        <fechagraba>2024-07-16T06:52:21.547-05:00</fechagraba>
+      </Table>
+      <Table diffgr:id="Table2" msdata:rowOrder="1">
+        <id>2</id>
+        <fechasol>2024-07-16T09:13:33.11-05:00</fechasol>
+        <usugraba>MarthaGV</usugraba>
+        <nomconvenio>ADMINISTRACION DE RECURSOS PARA MODERNIZACION DELSISTEMA DE ALUMBRADO PUBLICO E INSTALACION DE PANELES SOLARES EN TERRITORIOS UBICADOS EN EL DEPARTAMENTO DE ANTIOQUIA</nomconvenio>
+        <conveniosiif>10000886</conveniosiif>
+        <nit>890900286</nit>
+        <nomcli>DEPARTAMENTO DE ANTIOQUIA</nomcli>
+        <valor>3965825879</valor>
+        <evento>1</evento>
+        <Nitconsigna>890900286</Nitconsigna>
+        <nomconsigna>DEPARTAMENTO DE ANTIOQUIA</nomconsigna>
+        <anexobanco>BANCOLOMBIA 0602 CONVENIO 10000886 $3.965.825.879.pdf</anexobanco>
+        <anexoconfirma>SOPORTE INGRESO BANCOLOMBIA 0602 $3.965.825.879 CONVENIO 10000886.msg</anexoconfirma>
+        <fecproc>2024-07-16T16:47:52.05-05:00</fecproc>
+        <usuproc>DoraVV</usuproc>
+        <borrado>0</borrado>
+        <iden>2</iden>
+        <idsol>2</idsol>
+        <idconvenio>10000886</idconvenio>
+        <nomencargo>ADMON DE RECURSOS PARA LA MODERNIZACION DE ALUMBRADO PUBLICO E INSTALACION PANELES SOLARES</nomencargo>
+        <cuenta>100015564</cuenta>
+        <valoren>3965825879</valoren>
+        <usugraba1>MarthaGV</usugraba1>
+        <fechagraba>2024-07-16T09:13:33.297-05:00</fechagraba>
+      </Table>
+      <Table diffgr:id="Table3" msdata:rowOrder="2">
+        <id>3</id>
+        <fechasol>2024-07-16T09:15:15.833-05:00</fechasol>
+        <usugraba>MarthaGV</usugraba>
+        <nomconvenio>ADMINISTRACION DE RECURSOS PARA MODERNIZACION DELSISTEMA DE ALUMBRADO PUBLICO E INSTALACION DE PANELES SOLARES EN TERRITORIOS UBICADOS EN EL DEPARTAMENTO DE ANTIOQUIA</nomconvenio>
+        <conveniosiif>10000886</conveniosiif>
+        <nit>890900286</nit>
+        <nomcli>DEPARTAMENTO DE ANTIOQUIA</nomcli>
+        <valor>7027706007</valor>
+        <evento>1</evento>
+        <Nitconsigna>890900286</Nitconsigna>
+        <nomconsigna>DEPARTAMENTO DE ANTIOQUIA</nomconsigna>
+        <anexobanco>BANCOLOMBIA 0602 CONVENIO 10000886 $7.027.706.007.pdf</anexobanco>
+        <anexoconfirma>SOPORTE INGRESO BANCOLOMBIA 0602 $7.027.706.007 CONV 10000886.msg</anexoconfirma>
+        <fecproc>2024-07-16T16:48:44.687-05:00</fecproc>
+        <usuproc>DoraVV</usuproc>
+        <borrado>0</borrado>
+        <iden>3</iden>
+        <idsol>3</idsol>
+        <idconvenio>10000886</idconvenio>
+        <nomencargo>ADMON DE RECURSOS PARA LA MODERNIZACION DE ALUMBRADO PUBLICO E INSTALACION PANELES SOLARES</nomencargo>
+        <cuenta>100015564</cuenta>
+        <valoren>7027706007</valoren>
+        <usugraba1>MarthaGV</usugraba1>
+        <fechagraba>2024-07-16T09:15:16.007-05:00</fechagraba>
+      </Table>
+      <Table diffgr:id="Table4" msdata:rowOrder="3">
+        <id>4</id>
+        <fechasol>2024-07-16T10:06:55.173-05:00</fechasol>
+        <usugraba>GermanMG</usugraba>
+        <nomconvenio>VALORIZACION TUNEL DE OCCIDENTE</nomconvenio>
+        <conveniosiif>10000026</conveniosiif>
+        <nit>811003834</nit>
+        <nomcli>CONV.TUNEL OCCIDENTE</nomcli>
+        <valor>228429</valor>
+        <evento>1</evento>
+        <Nitconsigna>811003834</Nitconsigna>
+        <nomconsigna>CONV.TUNEL OCCIDENTE</nomconsigna>
+        <anexobanco>POPULAR 4197 CONSIGNACION $228.429.pdf</anexobanco>
+        <anexoconfirma>CORREO INVERSIONES $228.429  SOPORTE BANCO POPULAR 4197  JUNIO 14 DE 2024.msg</anexoconfirma>
+        <fecproc>2024-07-16T16:50:19.86-05:00</fecproc>
+        <usuproc>DoraVV</usuproc>
+        <borrado>0</borrado>
+        <iden>4</iden>
+        <idsol>4</idsol>
+        <idconvenio>10000026</idconvenio>
+        <nomencargo>VALORIZACION TUNEL DE OCCIDENTE</nomencargo>
+        <cuenta>10000563</cuenta>
+        <valoren>228429</valoren>
+        <usugraba1>GermanMG</usugraba1>
+        <fechagraba>2024-07-16T10:06:55.347-05:00</fechagraba>
+      </Table>
+      <Table diffgr:id="Table5" msdata:rowOrder="4">
+        <id>5</id>
+        <fechasol>2024-07-16T11:57:36.54-05:00</fechasol>
+        <usugraba>HectorVS</usugraba>
+        <nomconvenio>PROYECTO TUNELDEL TOYO Y SUS CONEXIONES VIALES  EN EL DEPTO CONTRATO INTERADMINISTRATIVO ENTRE EL DEPARTAMENTO Y EL IDEA PARA LA ADMINISTRACION Y PAGOS DE LOS RECURSOS DEL P</nomconvenio>
+        <conveniosiif>10000650</conveniosiif>
+        <nit>890900286</nit>
+        <nomcli>DEPARTAMENTO DE ANTIOQUIA</nomcli>
+        <valor>10</valor>
+        <evento>1</evento>
+        <Nitconsigna>890900286</Nitconsigna>
+        <nomconsigna>DEPARTAMENTO DE ANTIOQUIA</nomconsigna>
+        <anexobanco>resultado paso 1 - 908.pdf</anexobanco>
+        <anexoconfirma>PSC.jpg</anexoconfirma>
+        <fecproc>2024-07-16T11:58:24.04-05:00</fecproc>
+        <usuproc>Borro: HectorVS</usuproc>
+        <borrado>1</borrado>
+        <iden>5</iden>
+        <idsol>5</idsol>
+        <idconvenio>10000650</idconvenio>
+        <nomencargo>AJUSTES TOYO - DPTO DE ANTIOQUIA</nomencargo>
+        <cuenta>10009450</cuenta>
+        <valoren>10</valoren>
+        <usugraba1>HectorVS</usugraba1>
+        <fechagraba>2024-07-16T11:57:36.72-05:00</fechagraba>
+      </Table>
+      <Table diffgr:id="Table6" msdata:rowOrder="5">
+        <id>6</id>
+        <fechasol>2024-07-16T14:19:14.033-05:00</fechasol>
+        <usugraba>GermanMG</usugraba>
+        <nomconvenio>PROYECTO TUNELDEL TOYO Y SUS CONEXIONES VIALES  EN EL DEPTO CONTRATO INTERADMINISTRATIVO ENTRE EL DEPARTAMENTO Y EL IDEA PARA LA ADMINISTRACION Y PAGOS DE LOS RECURSOS DEL P</nomconvenio>
+        <conveniosiif>10000650</conveniosiif>
+        <nit>890900286</nit>
+        <nomcli>DEPARTAMENTO DE ANTIOQUIA</nomcli>
+        <valor>49047411799</valor>
+        <evento>1</evento>
+        <Nitconsigna>890900286</Nitconsigna>
+        <nomconsigna>DEPARTAMENTO DE ANTIOQUIA</nomconsigna>
+        <anexobanco>INGRESOS CUENTA BANCOLOMBIA 0602 POR $49.047.411.799.pdf</anexobanco>
+        <anexoconfirma>CUENTA BANCOLOMBIA 0602 POR $49.047.411.799.msg</anexoconfirma>
+        <fecproc>2024-07-16T16:56:08.93-05:00</fecproc>
+        <usuproc>DoraVV</usuproc>
+        <borrado>0</borrado>
+        <iden>6</iden>
+        <idsol>6</idsol>
+        <idconvenio>10000650</idconvenio>
+        <nomencargo>AJUSTES TOYO - DPTO DE ANTIOQUIA</nomencargo>
+        <cuenta>10009450</cuenta>
+        <valoren>23935106042</valoren>
+        <usugraba1>GermanMG</usugraba1>
+        <fechagraba>2024-07-16T14:19:14.207-05:00</fechagraba>
+      </Table>
+      <Table diffgr:id="Table7" msdata:rowOrder="6">
+        <id>6</id>
+        <fechasol>2024-07-16T14:19:14.033-05:00</fechasol>
+        <usugraba>GermanMG</usugraba>
+        <nomconvenio>PROYECTO TUNELDEL TOYO Y SUS CONEXIONES VIALES  EN EL DEPTO CONTRATO INTERADMINISTRATIVO ENTRE EL DEPARTAMENTO Y EL IDEA PARA LA ADMINISTRACION Y PAGOS DE LOS RECURSOS DEL P</nomconvenio>
+        <conveniosiif>10000650</conveniosiif>
+        <nit>890900286</nit>
+        <nomcli>DEPARTAMENTO DE ANTIOQUIA</nomcli>
+        <valor>49047411799</valor>
+        <evento>1</evento>
+        <Nitconsigna>890900286</Nitconsigna>
+        <nomconsigna>DEPARTAMENTO DE ANTIOQUIA</nomconsigna>
+        <anexobanco>INGRESOS CUENTA BANCOLOMBIA 0602 POR $49.047.411.799.pdf</anexobanco>
+        <anexoconfirma>CUENTA BANCOLOMBIA 0602 POR $49.047.411.799.msg</anexoconfirma>
+        <fecproc>2024-07-16T16:56:08.93-05:00</fecproc>
+        <usuproc>DoraVV</usuproc>
+        <borrado>0</borrado>
+        <iden>7</iden>
+        <idsol>6</idsol>
+        <idconvenio>10000650</idconvenio>
+        <nomencargo>COSTOS DE ADMON REC DEPARTAMENTO DE ANTIOQUIA</nomencargo>
+        <cuenta>10009841</cuenta>
+        <valoren>39000000</valoren>
+        <usugraba1>GermanMG</usugraba1>
+        <fechagraba>2024-07-16T14:19:14.303-05:00</fechagraba>
+      </Table>
+      <Table diffgr:id="Table8" msdata:rowOrder="7">
+        <id>6</id>
+        <fechasol>2024-07-16T14:19:14.033-05:00</fechasol>
+        <usugraba>GermanMG</usugraba>
+        <nomconvenio>PROYECTO TUNELDEL TOYO Y SUS CONEXIONES VIALES  EN EL DEPTO CONTRATO INTERADMINISTRATIVO ENTRE EL DEPARTAMENTO Y EL IDEA PARA LA ADMINISTRACION Y PAGOS DE LOS RECURSOS DEL P</nomconvenio>
+        <conveniosiif>10000650</conveniosiif>
+        <nit>890900286</nit>
+        <nomcli>DEPARTAMENTO DE ANTIOQUIA</nomcli>
+        <valor>49047411799</valor>
+        <evento>1</evento>
+        <Nitconsigna>890900286</Nitconsigna>
+        <nomconsigna>DEPARTAMENTO DE ANTIOQUIA</nomconsigna>
+        <anexobanco>INGRESOS CUENTA BANCOLOMBIA 0602 POR $49.047.411.799.pdf</anexobanco>
+        <anexoconfirma>CUENTA BANCOLOMBIA 0602 POR $49.047.411.799.msg</anexoconfirma>
+        <fecproc>2024-07-16T16:56:08.93-05:00</fecproc>
+        <usuproc>DoraVV</usuproc>
+        <borrado>0</borrado>
+        <iden>8</iden>
+        <idsol>6</idsol>
+        <idconvenio>10000650</idconvenio>
+        <nomencargo>GERENCIA TOYO - DPTO DE ANTIOQUIA</nomencargo>
+        <cuenta>10009477</cuenta>
+        <valoren>3858541219</valoren>
+        <usugraba1>GermanMG</usugraba1>
+        <fechagraba>2024-07-16T14:19:14.397-05:00</fechagraba>
+      </Table>
+      <Table diffgr:id="Table9" msdata:rowOrder="8">
+        <id>6</id>
+        <fechasol>2024-07-16T14:19:14.033-05:00</fechasol>
+        <usugraba>GermanMG</usugraba>
+        <nomconvenio>PROYECTO TUNELDEL TOYO Y SUS CONEXIONES VIALES  EN EL DEPTO CONTRATO INTERADMINISTRATIVO ENTRE EL DEPARTAMENTO Y EL IDEA PARA LA ADMINISTRACION Y PAGOS DE LOS RECURSOS DEL P</nomconvenio>
+        <conveniosiif>10000650</conveniosiif>
+        <nit>890900286</nit>
+        <nomcli>DEPARTAMENTO DE ANTIOQUIA</nomcli>
+        <valor>49047411799</valor>
+        <evento>1</evento>
+        <Nitconsigna>890900286</Nitconsigna>
+        <nomconsigna>DEPARTAMENTO DE ANTIOQUIA</nomconsigna>
+        <anexobanco>INGRESOS CUENTA BANCOLOMBIA 0602 POR $49.047.411.799.pdf</anexobanco>
+        <anexoconfirma>CUENTA BANCOLOMBIA 0602 POR $49.047.411.799.msg</anexoconfirma>
+        <fecproc>2024-07-16T16:56:08.93-05:00</fecproc>
+        <usuproc>DoraVV</usuproc>
+        <borrado>0</borrado>
+        <iden>9</iden>
+        <idsol>6</idsol>
+        <idconvenio>10000650</idconvenio>
+        <nomencargo>INTERVEN TOYO - DPTO DE ANTIOQUIA</nomencargo>
+        <cuenta>10009475</cuenta>
+        <valoren>4926559612</valoren>
+        <usugraba1>GermanMG</usugraba1>
+        <fechagraba>2024-07-16T14:19:14.483-05:00</fechagraba>
+      </Table>
+      <Table diffgr:id="Table10" msdata:rowOrder="9">
+        <id>6</id>
+        <fechasol>2024-07-16T14:19:14.033-05:00</fechasol>
+        <usugraba>GermanMG</usugraba>
+        <nomconvenio>PROYECTO TUNELDEL TOYO Y SUS CONEXIONES VIALES  EN EL DEPTO CONTRATO INTERADMINISTRATIVO ENTRE EL DEPARTAMENTO Y EL IDEA PARA LA ADMINISTRACION Y PAGOS DE LOS RECURSOS DEL P</nomconvenio>
+        <conveniosiif>10000650</conveniosiif>
+        <nit>890900286</nit>
+        <nomcli>DEPARTAMENTO DE ANTIOQUIA</nomcli>
+        <valor>49047411799</valor>
+        <evento>1</evento>
+        <Nitconsigna>890900286</Nitconsigna>
+        <nomconsigna>DEPARTAMENTO DE ANTIOQUIA</nomconsigna>
+        <anexobanco>INGRESOS CUENTA BANCOLOMBIA 0602 POR $49.047.411.799.pdf</anexobanco>
+        <anexoconfirma>CUENTA BANCOLOMBIA 0602 POR $49.047.411.799.msg</anexoconfirma>
+        <fecproc>2024-07-16T16:56:08.93-05:00</fecproc>
+        <usuproc>DoraVV</usuproc>
+        <borrado>0</borrado>
+        <iden>10</iden>
+        <idsol>6</idsol>
+        <idconvenio>10000650</idconvenio>
+        <nomencargo>OBRA TOYO - DPTO DE ANTIOQUIA</nomencargo>
+        <cuenta>10009452</cuenta>
+        <valoren>16288204926</valoren>
+        <usugraba1>GermanMG</usugraba1>
+        <fechagraba>2024-07-16T14:19:14.57-05:00</fechagraba>
+      </Table>
+      <Table diffgr:id="Table11" msdata:rowOrder="10">
+        <id>7</id>
+        <fechasol>2024-07-19T16:25:32.573-05:00</fechasol>
+        <usugraba>GermanMG</usugraba>
+        <nomconvenio>PROYECTO TUNELDEL TOYO Y SUS CONEXIONES VIALES  EN EL DEPTO CONTRATO INTERADMINISTRATIVO ENTRE EL DEPARTAMENTO Y EL IDEA PARA LA ADMINISTRACION Y PAGOS DE LOS RECURSOS DEL P</nomconvenio>
+        <conveniosiif>10000650</conveniosiif>
+        <nit>890900286</nit>
+        <nomcli>DEPARTAMENTO DE ANTIOQUIA</nomcli>
+        <valor>131739523</valor>
+        <evento>4</evento>
+        <Nitconsigna>8287012</Nitconsigna>
+        <nomconsigna>FLOREZ ACEVEDO CAMILO</nomconsigna>
+        <anexobanco>REINTEGRO A LABORES 2024030264546 ALCANCE OFICIO RADICADO 2024020033080.pdf</anexobanco>
+        <anexoconfirma>CORREO CERTIFICACION PARTIDAS POR CONCILIAR AL 18 JUN 2024 X 79.043.713 Y 52.695.810.msg</anexoconfirma>
+        <fecproc>2024-07-22T09:02:05.297-05:00</fecproc>
+        <usuproc>DoraVV</usuproc>
+        <borrado>0</borrado>
+        <iden>11</iden>
+        <idsol>7</idsol>
+        <idconvenio>10000650</idconvenio>
+        <nomencargo>PREDIOS TOYO - DPTO DE ANTIOQUIA</nomencargo>
+        <cuenta>10009458</cuenta>
+        <valoren>79043713</valoren>
+        <usugraba1>GermanMG</usugraba1>
+        <fechagraba>2024-07-19T16:25:32.763-05:00</fechagraba>
+      </Table>
+      <Table diffgr:id="Table12" msdata:rowOrder="11">
+        <id>7</id>
+        <fechasol>2024-07-19T16:25:32.573-05:00</fechasol>
+        <usugraba>GermanMG</usugraba>
+        <nomconvenio>PROYECTO TUNELDEL TOYO Y SUS CONEXIONES VIALES  EN EL DEPTO CONTRATO INTERADMINISTRATIVO ENTRE EL DEPARTAMENTO Y EL IDEA PARA LA ADMINISTRACION Y PAGOS DE LOS RECURSOS DEL P</nomconvenio>
+        <conveniosiif>10000650</conveniosiif>
+        <nit>890900286</nit>
+        <nomcli>DEPARTAMENTO DE ANTIOQUIA</nomcli>
+        <valor>131739523</valor>
+        <evento>4</evento>
+        <Nitconsigna>8287012</Nitconsigna>
+        <nomconsigna>FLOREZ ACEVEDO CAMILO</nomconsigna>
+        <anexobanco>REINTEGRO A LABORES 2024030264546 ALCANCE OFICIO RADICADO 2024020033080.pdf</anexobanco>
+        <anexoconfirma>CORREO CERTIFICACION PARTIDAS POR CONCILIAR AL 18 JUN 2024 X 79.043.713 Y 52.695.810.msg</anexoconfirma>
+        <fecproc>2024-07-22T09:02:05.297-05:00</fecproc>
+        <usuproc>DoraVV</usuproc>
+        <borrado>0</borrado>
+        <iden>12</iden>
+        <idsol>7</idsol>
+        <idconvenio>10000650</idconvenio>
+        <nomencargo>PREDIOS TOYO - MPIO DE MEDELLIN</nomencargo>
+        <cuenta>10009473</cuenta>
+        <valoren>52695810</valoren>
+        <usugraba1>GermanMG</usugraba1>
+        <fechagraba>2024-07-19T16:25:32.857-05:00</fechagraba>
+      </Table>
+    </NewDataSet>
+  </diffgr:diffgram>
+</DataSet>

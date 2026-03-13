@@ -1,0 +1,119 @@
+Movimientos Cuenta
+
+select T04.C40NID id, T04.C40NOM nombre_cliente, T03.N01NOC nombre_cuenta, T03.N01EST estado, T03.N01FAP fecha_apertura, T01.N03NPR umero_cuenta, T03.N01NPO numero_producto, T01.N03FPR fech_movimiento,  trunc(T01.N03FPR / 100) fechaAM,
+T01.N03CTR codigo_movimiento, T02.J03DTR descripcion_movimiento, T01.N03VMO Valor 
+from CLDPRD06.IDEINPROAS.SIIN03 T01,CLDPRD06.IDEINPROAS.SIIJ03 T02,CLDPRD06.IDEINPROAS.SIIN01P T03,CLDPRD06.IDEINPROAS.SIIC40P T04
+where T01.N03CTR  = T02.J03NTR and T01.N03NPR = T03.N01NPR and T03.N01NID = C40FUM
+AND T01.N03FPR >= 20220101
+fetch first 100 rows only
+
+
+filtro
+por fecha movimiento año-mes
+por #cuenta
+por nombre_cliente
+por nit
+  
+  
+  
+  
+  5770QU1  V7R4M0  190621         IBM Query for IBM i          CLDPRD06  8/01/24   16:37:56         Page    1
+    Query . . . . . . . . . . . . . . . . . MOVICTAOPE
+      Library . . . . . . . . . . . . . . . QRYSIDEA
+    Query text  . . . . . . . . . . . . . . MOVIMIENTOS DE CUENTAS CARLOSOA
+    Query CCSID . . . . . . . . . . . . . . 65535
+    Query language id . . . . . . . . . . . ESP
+    Query country or region id  . . . . . . ES
+      *** . is the decimal separator character for this query ***
+    Collating sequence  . . . . . . . . . . Hexadecimal
+    Processing options
+      Use rounding  . . . . . . . . . . . . Yes (default)
+      Ignore decimal data errors  . . . . . No (default)
+      Ignore substitution warnings  . . . . Yes
+      Use collating for all compares  . . . Yes
+  Selected files
+    ID     File           Library       Member        Record Format
+    T01    SIIN03         IDEINPROAS    SIIN03        SIIN03R
+    T02    SIIJ03         IDEINPROAS    SIIJ03        SIIJ03R
+    T03    SIIN01P        IDEINPROAS    SIIN01P       SIIN01R
+    T04    SIIC40P        IDEINPROAS    SIIC40P       SIIC40R
+  Join tests
+    Type of join  . . . . . . . . . . . . . Matched records
+    Field              Test              Field
+    T01.N03CTR         EQ                T02.J03NTR
+    T01.N03NPR         EQ                T03.N01NPR
+    T03.N01NID         EQ                C40FUM
+  Result fields
+    Name        Expression                         Column Heading          Len  Dec
+    FECHAMVTO   T01.N03FPR / 100                                             6    0
+                                  IBM Query for IBM i                    8/01/24   16:37:56         Page    2
+  Select record tests
+    AND/OR   Field             Test     Value (Field, Numbers, or 'Characters')
+             T01.N03FPR        GE       20220101
+  Ordering of selected fields
+    Field           Sort      Ascending/  Break  Field
+    Name            Priority  Descending  Level  Text
+    T04.C40NID                                   NUMERO DE IDENTIFICACION
+    T04.C40NOM                                   NOMBRE O RAZON SOCIAL
+    T03.N01NOC                                   NOMBRE DE LA CUENTA
+    T03.N01EST                                   ESTADO DE LA CUENTA
+    T03.N01FAP                                   FECHA APERTURA CUENTA
+    T01.N03NPR      10        A                  NUMERO DE CUENTA CORRIENTE
+    T03.N01NPO                                   NUMERO DEL PRODUCTO
+    T01.N03FPR      20        A                  FECHA DE PROCESO AAMMDD
+    FECHAMVTO
+    T01.N03CTR                                   CODIGO DE LA TRANSACCION
+    T02.J03DTR                                   DESCRIPCION TRANSACCION
+    T01.N03VMO                                   VAL EN MONEDA DE OPERACION
+    T02.J03DNT                                   DESCRIPCION NEMOTECNICA
+  Report column formatting and summary functions
+    Summary functions:  1-Total, 2-Average, 3-Minimum, 4-Maximum, 5-Count           Overrides
+    Field           Summary    Column                                Dec  Null       Dec  Numeric
+    Name            Functions  Spacing  Column Headings         Len  Pos  Cap   Len  Pos  Editing
+    T04.C40NID                 0        NIT CLIENTE              16
+    T04.C40NOM                 2        NOMBRE CLIENTE           50
+    T03.N01NOC                 2        NOMBRE CTA               50
+    T03.N01EST                 2        ESTADO CTA                3    0
+    T03.N01FAP                 2        FECHA APERTURA            9    0
+    T01.N03NPR                 2        NUMERO CUENTA            17
+    T03.N01NPO                 2        N01NPO                    3    0
+    T01.N03FPR                 1        FECHAMVTO                 9    0          8    0
+    FECHAMVTO                  2        FECHAMVTO                 6    0
+    T01.N03CTR                 1        COD                       3    0
+                                        TRAN
+    T02.J03DTR                 1        TRANSACCION              30              22
+    T01.N03VMO                 1        VALOR                    21    0         15    0
+    T02.J03DNT                 2        J03DNT                    5
+                                  IBM Query for IBM i                    8/01/24   16:37:56         Page    3
+  Selected output attributes
+    Output type . . . . . . . . . . . . . . Database file
+    Form of output  . . . . . . . . . . . . Detail
+    Line wrapping . . . . . . . . . . . . . No
+  Database file output
+    File  . . . . . . . . . . . . . . . . . MOVICTAOPE
+      Library . . . . . . . . . . . . . . . IDEINPROAS
+    Member  . . . . . . . . . . . . . . . . MOVICTAOPE
+    Data in file  . . . . . . . . . . . . . Replace file
+    For a new file:
+      Authority . . . . . . . . . . . . . . *ALL
+      Text about
+        the file  . . . . . . . . . . . . .
+    Print definition  . . . . . . . . . . . Yes
+  Output file record format
+    Output record length  . . . . . . . . .   201
+    Field list:
+      Field          Begin   Len  Dec   Null  Data Type            CCSID  Text
+      C40NID             1    16              Character              284  NUMERO DE IDENTIFICACION
+      C40NOM            17    50              Character              284  NOMBRE O RAZON SOCIAL
+      N01NOC            67    50              Character               37  NOMBRE DE LA CUENTA
+      N01EST           117     3    0         Packed decimal           0  ESTADO DE LA CUENTA
+      N01FAP           119     9    0         Packed decimal           0  FECHA APERTURA CUENTA
+      N03NPR           124    17              Character              284  NUMERO DE CUENTA CORRIENTE
+      N01NPO           141     3    0         Packed decimal           0  NUMERO DEL PRODUCTO
+      N03FPR           143     9    0         Packed decimal           0  FECHA DE PROCESO AAMMDD
+      FECHAMVTO        148     6    0         Zoned decimal            0  T01.N03FPR / 100
+      N03CTR           154     3    0         Packed decimal           0  CODIGO DE LA TRANSACCION
+      J03DTR           156    30              Character              284  DESCRIPCION TRANSACCION
+      N03VMO           186    21    0         Packed decimal           0  VAL EN MONEDA DE OPERACION
+      J03DNT           197     5              Character              284  DESCRIPCION NEMOTECNICA
+                  * * * * *    E N D   O F   Q U E R Y   P R I N T   * * * * *
